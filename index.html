@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy · SubLink AI &amp; SuperHap</title>
-  <meta name="description" content="How the SubLink AI Chrome extension and the SuperHap iPhone app handle your data: no account, no server of ours, your words stay on your devices.">
+  <title>Privacy Policy · SubLink AI &amp; Pocket Spark: Words</title>
+  <meta name="description" content="How the SubLink AI Chrome extension and the Pocket Spark: Words iPhone app handle your data: an account is optional, and your words stay on your devices.">
   <link rel="icon" href="sublink.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,19 +17,19 @@
       <div class="apps">
         <span class="app"><img src="sublink.png" alt="" width="44" height="44"> SubLink AI</span>
         <span class="amp">&amp;</span>
-        <span class="app"><img src="superhap.svg" alt="" width="44" height="44"> SuperHap</span>
+        <span class="app"><img src="superhap.svg" alt="" width="44" height="44"> Pocket Spark: Words</span>
       </div>
       <h1>Privacy Policy</h1>
-      <p class="lede">Your words are yours. We don't run a server that collects them, and you never need an account.</p>
-      <p class="meta"><span>Last updated November 16, 2026</span><span class="dot">·</span><span class="by">Alethetic Labs · Calgary, Canada</span></p>
+      <p class="lede">Your words are yours. An account is optional: without one, your words stay on your devices and your requests go straight to the AI you choose.</p>
+      <p class="meta"><span>Last updated November 28, 2026</span><span class="dot">·</span><span class="by">Alethetic Labs · Calgary, Canada</span></p>
     </div>
   </header>
 
   <main class="wrap">
     <section class="promises" aria-label="In short">
-      <div class="promise"><h3>No account</h3><p>No sign-up, no email, no password. Just install and learn.</p></div>
+      <div class="promise"><h3>No account needed</h3><p>Just install and learn. Signing in is only for the optional SubLink AI (no key needed).</p></div>
       <div class="promise"><h3>Stays on your devices</h3><p>Words, settings and progress live on your computer and phone.</p></div>
-      <div class="promise"><h3>Straight to your AI</h3><p>Requests go from you to the AI you picked, with your own key. Never through us.</p></div>
+      <div class="promise"><h3>Straight to your AI</h3><p>With your own key, requests go from you to the AI you picked. Only the optional SubLink AI goes through our server.</p></div>
       <div class="promise"><h3>No ads, no tracking</h3><p>No analytics, no ad tools, and we never sell or share your data.</p></div>
     </section>
 
@@ -38,6 +38,7 @@
         <p class="toc-title">On this page</p>
         <a href="#device">What stays on your devices</a>
         <a href="#ai">What goes to an AI service</a>
+        <a href="#account">SubLink AI account (optional)</a>
         <a href="#subtitles">Reading subtitles</a>
         <a href="#sync">Syncing with your phone</a>
         <a href="#downloads">Downloads</a>
@@ -56,15 +57,16 @@
             <li>Your settings, including the app's language and your daily reminder time.</li>
             <li>Your AI service keys, for example a Google Gemini key. On the iPhone, a key you choose to share from the extension is kept in the phone's secure storage (the iOS Keychain).</li>
             <li>The words you save, their meanings, your quizzes and flashcards, and your review progress.</li>
-            <li>Downloaded offline models (voices, translation and in-browser AI), cached in your browser.</li>
+            <li>Hap's memory of your earlier chats, so he can remember what you told him. You can switch it off, or forget everything, in the chat's <b>Memory</b> menu.</li>
+            <li>Downloaded offline models (translation and in-browser AI), cached in your browser.</li>
           </ul>
-          <p class="tip">You can delete all of it at any time: remove the extension, use <b>Remove everything from this phone</b> in SuperHap's Settings, or delete the app.</p>
+          <p class="tip">You can delete all of it at any time: remove the extension, use <b>Remove everything from this phone</b> in the Settings of Pocket Spark: Words, or delete the app.</p>
         </section>
 
         <section id="ai" class="card">
           <h2><span class="n">2</span>What goes to an AI service, and when</h2>
           <p>When you hover a word, ask for a translation, explanation or recap, chat with Hap, or play a natural voice, the text needed for that request is sent to the AI service <b>you chose in Setup</b>. That's usually the subtitle line, the word, the show's title and a few recent lines for context, or your chat message. When you talk to Hap on the iPhone, your recording is sent to Google Gemini so it can be written down as text.</p>
-          <p>The request goes directly from your device to that service, with your own key. It doesn't pass through us, and we can't see it.</p>
+          <p>With your own key, the request goes directly from your device to that service. It doesn't pass through us, and we can't see it. Only if you choose <b>SubLink AI (no key needed)</b> does it go through our server (section 3).</p>
           <div class="table">
             <div class="row head"><span>Service</span><span>Its privacy policy</span></div>
             <div class="row"><span>Google Gemini</span><span><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> · <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a></span></div>
@@ -77,57 +79,71 @@
           <p class="tip">On a free Gemini key, Google may use what you send to improve its products. If that matters to you, use a paid key or one of the on-device options.</p>
         </section>
 
+        <section id="account" class="card">
+          <h2><span class="n">3</span>SubLink AI account (optional)</h2>
+          <p>If you choose <b>SubLink AI (no key needed)</b> in Setup, you sign in with Google. We then keep, on our server (run on Cloudflare):</p>
+          <ul>
+            <li>your Google account ID and email address, to keep your free trial, your daily limits and your Pro subscription;</li>
+            <li>how many AI answers and premium-voice seconds you used each day, and your time zone, so your limits reset at your midnight;</li>
+            <li>your Stripe customer and subscription IDs, if you buy Pro.</li>
+          </ul>
+          <p>Your requests (your chat message, or the subtitle text, the word and a few recent lines for context) go through our server to <b>Google Gemini</b>, which writes the answer and the premium voice. We don't keep the text of your requests or answers on our server. Google processes them under the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a>.</p>
+          <p class="tip"><b>Delete your account</b> at any time in SubLink AI → Setup → <b>Delete my SubLink AI account</b>. It removes everything above from our server straight away. If you have Pro, cancel it first in <b>Manage subscription</b>. We keep only a one-way scrambled form of your Google ID, so the free trial can't be started again; it can't be turned back into your ID or email.</p>
+        </section>
+
         <section id="subtitles" class="card">
-          <h2><span class="n">3</span>Reading subtitles</h2>
-          <p>On Netflix, Prime Video and YouTube, the extension reads the subtitles shown on the page, and the subtitle tracks the episode offers, so it can explain and translate them. They're kept in the browser's memory while you watch, and only sent anywhere as part of an AI request you make (section 2) or to your own phone (section 4). The extension doesn't run on any other website.</p>
+          <h2><span class="n">4</span>Reading subtitles</h2>
+          <p>On Netflix, Prime Video and YouTube, the extension reads the subtitles shown on the page, and the subtitle tracks the episode offers, so it can explain and translate them. They're kept in the browser's memory while you watch, and only sent anywhere as part of an AI request you make (section 2) or to your own phone (section 5). The extension doesn't run on any other website.</p>
         </section>
 
         <section id="sync" class="card">
-          <h2><span class="n">4</span>Syncing with your phone</h2>
-          <p>SubLink AI and SuperHap talk to each other directly over your home Wi-Fi, after you pair them once with a code. Your words, review progress and live subtitle lines go straight between your computer and your phone, never through the internet or us.</p>
+          <h2><span class="n">5</span>Syncing with your phone</h2>
+          <p>SubLink AI and Pocket Spark: Words talk to each other directly over your home Wi-Fi, after you pair them once with a code. Your words, review progress and live subtitle lines go straight between your computer and your phone, never through the internet or us.</p>
           <p>Your phone only answers the computer it was paired with, which proves itself with a key made when you paired. This traffic stays inside your home network, but apart from your AI key it isn't encrypted, so only sync on a Wi-Fi network you trust. If you turn on <b>Let my phone use my Gemini key</b>, your key is encrypted with the pairing key on the way and stored in your phone's secure storage.</p>
           <p>If your phone's Wi-Fi address changes, the extension may check the other devices on your home network to find it again. Only your own paired phone can answer that check.</p>
         </section>
 
         <section id="downloads" class="card">
-          <h2><span class="n">5</span>Downloads</h2>
-          <p>If you choose an offline voice, offline translation or in-browser AI, its model files are downloaded once from Hugging Face. Like any website, Hugging Face can see your IP address when you download. See the <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face privacy policy</a>.</p>
+          <h2><span class="n">6</span>Downloads</h2>
+          <p>If you choose offline translation or in-browser AI, its model files are downloaded once from Hugging Face. Like any website, Hugging Face can see your IP address when you download. See the <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face privacy policy</a>.</p>
         </section>
 
         <section id="payments" class="card">
-          <h2><span class="n">6</span>Payments</h2>
+          <h2><span class="n">7</span>Payments</h2>
           <div class="duo">
+            <div><h3>SubLink AI Pro</h3><p>A subscription paid on Stripe's own page. Stripe receives your card details and email; we never see your card. We only receive your Stripe customer and subscription IDs and whether Pro is active (section 3). Cancel any time in <b>Manage subscription</b>. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a></p></div>
             <div><h3>Tips in the extension</h3><p>Handled by Stripe on Stripe's own page. Stripe receives your card details and email. We only see the amount, your email and your country, never your full card number. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a></p></div>
-            <div><h3>Unlocking SuperHap</h3><p>A purchase through Apple. Apple handles the payment and only tells the app that the purchase was made. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></p></div>
+            <div><h3>Unlocking Pocket Spark: Words</h3><p>A purchase through Apple. Apple handles the payment and only tells the app that the purchase was made. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a></p></div>
           </div>
         </section>
 
         <section id="iphone" class="card">
-          <h2><span class="n">7</span>iPhone permissions</h2>
+          <h2><span class="n">8</span>iPhone permissions</h2>
           <div class="perms">
             <div><p><b>Microphone</b> only while you tap to talk to Hap or practise pronunciation. The recording goes to Google Gemini to be written down (section 2) and isn't kept.</p></div>
-            <div><p><b>Local network</b> to sync with SubLink AI on your computer (section 4).</p></div>
+            <div><p><b>Local network</b> to sync with SubLink AI on your computer (section 5).</p></div>
             <div><p><b>Notifications</b> for your daily review reminder, scheduled on the phone itself.</p></div>
           </div>
         </section>
 
         <section id="dont" class="card">
-          <h2><span class="n">8</span>What we don't do</h2>
+          <h2><span class="n">9</span>What we don't do</h2>
           <ul class="checks">
-            <li>We don't have accounts, and we don't collect your name or email in the apps.</li>
+            <li>Accounts are optional. We only receive your email if you sign in for SubLink AI (section 3), and we never ask for your name.</li>
             <li>We don't use analytics, advertising or tracking tools, and we don't track you across other apps or websites.</li>
             <li>We don't sell or share your data.</li>
           </ul>
         </section>
 
         <section id="children" class="card">
-          <h2><span class="n">9</span>Children</h2>
-          <p>The apps aren't directed at children under 13, and we don't knowingly collect information from them. The apps don't collect personal information from anyone (section 8).</p>
+          <h2><span class="n">10</span>Children</h2>
+          <p>The apps aren't directed at children under 13, and we don't knowingly collect information from them. The apps don't collect personal information unless someone signs in for the optional SubLink AI (section 3).</p>
         </section>
 
         <section id="help" class="card">
-          <h2><span class="n">10</span>Help, changes &amp; contact</h2>
+          <h2><span class="n">11</span>Help, changes &amp; contact</h2>
           <p><b>Get help</b> and <b>Report a bug</b> open our Discord server, where Discord's own privacy policy applies.</p>
+          <p>To delete your SubLink AI account, use the button in Setup (section 3). Everything else is on your own devices, and goes away when you remove the extension or the app.</p>
           <p>If this policy changes, we'll update this page and the date at the top.</p>
           <a class="button" href="https://discord.gg/qkDSwCfN" target="_blank" rel="noopener">Ask us on Discord</a>
         </section>
